@@ -1,0 +1,4 @@
+# Sensitive variables
+.env
+.env.*
+!.env.example
