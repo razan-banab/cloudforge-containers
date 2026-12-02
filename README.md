@@ -89,13 +89,20 @@ The project was tested to verify:
 
 ## Screenshots
 
-| Description | Evidence |
-|---|---|
-| Running containers | `docs/screenshots/containers-running.png` |
-| Healthy services | `docs/screenshots/healthy-containers.png` |
-| Docker network | `docs/screenshots/docker-network.png` |
-| Database persistence | `docs/screenshots/database-persistence.png` |
-| Application registration | `docs/screenshots/application-registration.png` |
+### Running Containers
+![Running Containers](docs/screenshots/containers-running.png)
+
+### Healthy Services
+![Healthy Services](docs/screenshots/healthy-containers.png)
+
+### Docker Network
+![Docker Network](docs/screenshots/docker-network.png)
+
+### Database Persistence
+![Database Persistence](docs/screenshots/database-persistence.png)
+
+### Application Registration
+![Application Registration](docs/screenshots/application-registration.png)
 
 ## Cleanup
 
